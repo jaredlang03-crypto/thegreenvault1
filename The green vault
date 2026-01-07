@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Green Vault</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #0f1f17;
+            color: #e6e6e6;
+        }
+
+        header {
+            padding: 80px 20px;
+            text-align: center;
+            background: linear-gradient(180deg, #0f1f17, #08130e);
+        }
+
+        header h1 {
+            font-size: 3rem;
+            letter-spacing: 2px;
+            color: #9adbb3;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: #cfcfcf;
+        }
+
+        section {
+            padding: 60px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        h2 {
+            color: #9adbb3;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+        }
+
+        .info-box {
+            background-color: #13261c;
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 30px;
+        }
+
+        .info-box p {
+            line-height: 1.7;
+            color: #dddddd;
+        }
+
+        .contact a {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 12px 25px;
+            background-color: #1f5f3a;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .contact a:hover {
+            background-color: #2e8b57;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background-color: #08130e;
+            color: #999;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>The Green Vault</h1>
+    <p>Luxury. Discretion. Elevated Living.</p>
+</header>
+
+<section>
+    <div class="info-box">
+        <h2>About Us</h2>
+        <p>
+            The Green Vault is a refined luxury destination offering premium products at
+            accessible prices. Our carefully curated selection blends sophistication,
+            quality, and exclusivity — without the intimidating price tag.
+            <br><br>
+            Designed for both connoisseurs and newcomers alike, we proudly welcome
+            the public into an elegant yet relaxed environment where luxury feels
+            inviting, not reserved.
+        </p>
+    </div>
+
+    <div class="info-box contact">
+        <h2>Visit Us</h2>
+        <p>
+            📍 <strong>Address:</strong><br>
+            44 Padstow Street, Alberton
+            <br><br>
+            📞 <strong>Contact:</strong><br>
+            Terence: 063 731 5153<br>
+            Tonja: 084 716 0818
+        </p>
+
+        <a href="https://wa.me/27637315153" target="_blank">WhatsApp Terence</a>
+        <br>
+        <a href="https://wa.me/27847160818" target="_blank">WhatsApp Tonja</a>
+    </div>
+</section>
+
+<footer>
+    © 2026 The Green Vault — All Rights Reserved
+</footer>
+
+</body>
+</html>
